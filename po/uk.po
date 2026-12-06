@@ -6,10 +6,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Git v2.55\n"
+"Project-Id-Version: Git v2.98\n"
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
-"POT-Creation-Date: 2026-09-27 15:58+0800\n"
-"PO-Revision-Date: 2026-06-27 10:23-0700\n"
+"POT-Creation-Date: 2026-12-05 15:17-0800\n"
+"PO-Revision-Date: 2026-12-05 15:59-0800\n"
 "Last-Translator: Arkadii Yakovets <ark@cho.red>\n"
 "Language-Team: Ukrainian <https://github.com/arkid15r/git-uk-l10n/>\n"
 "Language: uk\n"
@@ -681,11 +681,11 @@ msgstr "Ревізія не пов’язана з комітом"
 #, c-format
 msgid ""
 "\n"
-"Disable this message with \"git config set advice.%s false\""
+"Disable this message with \"git config set --global advice.%s false\""
 msgstr ""
 "\n"
-"Вимкнути це повідомлення можна за допомогою \"git config set advice.%s "
-"false\""
+"Вимкнути це повідомлення можна за допомогою \"git config set --global advice."
+"%s false\""
 
 #, c-format
 msgid "%shint:%s%.*s%s\n"
@@ -1439,8 +1439,11 @@ msgid "path is not valid UTF-8: %s"
 msgstr "шлях не є припустимим UTF-8: %s"
 
 #, c-format
-msgid "path too long (%d chars, SHA1: %s): %s"
-msgstr "шлях занадто довгий (%d символів, SHA1: %s): %s"
+msgid "path too long (%d char, SHA1: %s): %s"
+msgid_plural "path too long (%d chars, SHA1: %s): %s"
+msgstr[0] "шлях занадто довгий (%d символ, SHA1: %s): %s"
+msgstr[1] "шлях занадто довгий (%d символи, SHA1: %s): %s"
+msgstr[2] "шлях занадто довгий (%d символів, SHA1: %s): %s"
 
 #, c-format
 msgid "timestamp too large for this system: %<PRIuMAX>"
@@ -2843,6 +2846,10 @@ msgid "must end with a color"
 msgstr "повинно закінчуватися кольором"
 
 #, c-format
+msgid "missing value for '%s'"
+msgstr "відсутнє значення для \"%s\""
+
+#, c-format
 msgid "unknown value for config '%s': %s"
 msgstr "невідоме значення для конфігурації \"%s\": %s"
 
@@ -2852,6 +2859,14 @@ msgid ""
 msgstr ""
 "опція diff-algorithm приймає значення \"myers\", \"minimal\", \"patience\" "
 "та \"histogram\""
+
+#, c-format
+msgid "ignoring overly large ignore-revs blob '%s'"
+msgstr "ігнорування надто великого blob ignore-revs \"%s\""
+
+#, c-format
+msgid "ignoring overly large ignore-revs file '%s'"
+msgstr "ігнорування надто великого файлу ignore-revs \"%s\""
 
 #, c-format
 msgid "cannot find revision %s to ignore"
@@ -3959,7 +3974,10 @@ msgstr "Переключено на гілку \"%s\"\n"
 
 #, c-format
 msgid " ... and %d more.\n"
-msgstr " ... та ще %d.\n"
+msgid_plural " ... and %d more.\n"
+msgstr[0] " ... та ще %d.\n"
+msgstr[1] " ... та ще %d.\n"
+msgstr[2] " ... та ще %d.\n"
 
 #, c-format
 msgid ""
@@ -4078,7 +4096,10 @@ msgstr "очікувалось тільки одне посилання"
 
 #, c-format
 msgid "only one reference expected, %d given."
-msgstr "очікувалось тільки одне посилання, надано %d."
+msgid_plural "only one reference expected, %d given."
+msgstr[0] "очікувалось тільки одне посилання, надано %d."
+msgstr[1] "очікувалось тільки одне посилання, надано %d."
+msgstr[2] "очікувалось тільки одне посилання, надано %d."
 
 #, c-format
 msgid "invalid reference: %s"
@@ -4619,8 +4640,11 @@ msgstr "git директорія"
 msgid "separate git dir from working tree"
 msgstr "відокремити git-директорію від робочого дерева"
 
-msgid "specify the reference format to use"
-msgstr "вкажіть формат посилання, який потрібно використовувати"
+msgid "specify the reference storage format to use"
+msgstr "вказати формат зберігання посилань, який потрібно використовувати"
+
+msgid "specify the object storage format to use"
+msgstr "вказати формат зберігання обʼєктів, який потрібно використовувати"
 
 msgid "key=value"
 msgstr "ключ=значення"
@@ -4664,6 +4688,10 @@ msgstr "Треба вказати сховище для клонування."
 #, c-format
 msgid "unknown ref storage format '%s'"
 msgstr "невідомий формат зберігання посилань \"%s\""
+
+#, c-format
+msgid "unknown object storage format '%s'"
+msgstr "невідомий формат зберігання обʼєктів \"%s\""
 
 #, c-format
 msgid "repository '%s' does not exist"
@@ -4735,6 +4763,17 @@ msgstr "джерельне сховище є неглибоким, клонув�
 
 msgid "source repository is shallow, ignoring --local"
 msgstr "джерельне сховище є неглибоким, --local ігноровано"
+
+msgid "cannot perform local clone with non-default object storage format"
+msgstr ""
+"неможливо виконати локальне клонування з нестандартним форматом зберігання "
+"обʼєктів"
+
+msgid ""
+"falling back to non-local clone because of non-default object storage format"
+msgstr ""
+"повернення до нелокального клонування через нестандартний формат зберігання "
+"обʼєктів"
 
 msgid "--local is ignored"
 msgstr "--local ігноровано"
@@ -4824,6 +4863,10 @@ msgstr "директорія об’єктів для зберігання гр�
 
 msgid "if the commit-graph is split, only verify the tip file"
 msgstr "якщо коміт-граф розщеплено, перевіряти тільки файл підказок"
+
+#, c-format
+msgid "could not find object directory matching %s"
+msgstr "не вдалося знайти директорію обʼєктів, що відповідає %s"
 
 #, c-format
 msgid "Could not open commit-graph '%s'"
@@ -6886,6 +6929,12 @@ msgid "unknown --signed-tags mode '%s'"
 msgstr "невідомий --signed-tags режим \"%s\""
 
 #, c-format
+msgid "option '%s' forbidden in input without --allow-unsafe-features"
+msgstr ""
+"опцію \"%s\" не можна використовувати у вхідних даних без --allow-unsafe-"
+"features"
+
+#, c-format
 msgid "feature '%s' forbidden in input without --allow-unsafe-features"
 msgstr ""
 "особливість \"%s\" не можна використовувати без --allow-unsafe-features"
@@ -7016,6 +7065,9 @@ msgstr "git fetch --all [<опції>]"
 
 msgid "fetch.parallel cannot be negative"
 msgstr "fetch.parallel не може бути відʼємним"
+
+msgid "missing value for 'fetch.followRemoteHEAD'"
+msgstr "відсутнє значення для \"fetch.followRemoteHEAD\""
 
 #, c-format
 msgid "unrecognized fetch.followRemoteHEAD value '%s' ignored"
@@ -7161,15 +7213,15 @@ msgid ""
 "migrate your repository to use the 'reftable' backend with the\n"
 "following command:\n"
 "\n"
-"    git refs migrate --ref-format=reftable\n"
+"    git refs migrate --ref-storage-format=reftable\n"
 "\n"
 "Please keep in mind that not all implementations of Git support this\n"
 "new format yet. So if you use tools other than Git to access this\n"
 "repository it may not be an option to migrate to reftables.\n"
 msgstr ""
-"Ви використовуєте файлову систему, яка не розрізняє регістр, а віддалений "
-"ресурс, з якого ви\n"
-"намагаєтеся завантажити дані, містить посилання, що відрізняються лише "
+"Ви використовуєте файлову систему, яка не розрізняє регістр, а віддалене "
+"сховище, з якого ви\n"
+"намагаєтеся отримати дані, містить посилання, що відрізняються лише "
 "регістром.\n"
 "Зберегти такі посилання за допомогою бекенду \"files\" неможливо. Ви\n"
 "можете або прийняти це як є, але в такому випадку ви не зможете\n"
@@ -7177,7 +7229,7 @@ msgstr ""
 "змінити бекенд вашого сховища на \"reftable\" за допомогою\n"
 "наступної команди:\n"
 "\n"
-"    git refs migrate --ref-format=reftable\n"
+"    git refs migrate --ref-storage-format=reftable\n"
 "\n"
 "Зверніть увагу, що не всі реалізації Git ще підтримують цей\n"
 "новий формат. Тому, якщо ви використовуєте інші інструменти, крім Git, для "
@@ -7478,8 +7530,8 @@ msgstr "виводити тільки ті посилання, що не міс�
 msgid "read reference patterns from stdin"
 msgstr "читати шаблони посилань з stdin"
 
-msgid "also include HEAD ref and pseudorefs"
-msgstr "також включити HEAD та псевдопосилання"
+msgid "also include root refs"
+msgstr "також включити кореневі посилання"
 
 msgid "cannot use --start-after with custom sort options"
 msgstr ""
@@ -7569,8 +7621,11 @@ msgid "Checking %s"
 msgstr "Перевірка %s"
 
 #, c-format
-msgid "Checking connectivity (%d objects)"
-msgstr "Перевірка підключення (%d обʼєктів)"
+msgid "Checking connectivity (%d object)"
+msgid_plural "Checking connectivity (%d objects)"
+msgstr[0] "Перевірка підключення (%d обʼєкт)"
+msgstr[1] "Перевірка підключення (%d обʼєкти)"
+msgstr[2] "Перевірка підключення (%d обʼєктів)"
 
 #, c-format
 msgid "%s: object corrupt or missing"
@@ -8420,27 +8475,39 @@ msgstr "\"git help config\" для додаткової інформації"
 
 msgid ""
 "git history drop <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-"empty=(drop|keep|abort)]"
+"empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 msgstr ""
 "git history drop <коміт> [--dry-run] [--update-refs=(branches|head)] [--"
-"empty=(drop|keep|abort)]"
+"empty=(drop|keep|abort)] [--[no-]gpg-sign[=<ідентифікатор-ключа>]]"
 
 msgid ""
 "git history fixup <commit> [--dry-run] [--update-refs=(branches|head)] [--"
-"reedit-message] [--empty=(drop|keep|abort)]"
+"reedit-message] [--empty=(drop|keep|abort)] [--[no-]gpg-sign[=<key-id>]]"
 msgstr ""
 "git history fixup <коміт> [--dry-run] [--update-refs=(branches|head)] [--"
-"reedit-message] [--empty=(drop|keep|abort)]"
-
-msgid "git history reword <commit> [--dry-run] [--update-refs=(branches|head)]"
-msgstr "git history reword <коміт> [--dry-run] [--update-refs=(branches|head)]"
+"reedit-message] [--empty=(drop|keep|abort)] [--[no-]gpg-sign[=<ідентифікатор-"
+"ключа>]]"
 
 msgid ""
-"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--] "
-"[<pathspec>...]"
+"git history reword <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]]"
 msgstr ""
-"git history split <коміт> [--dry-run] [--update-refs=( branches|head) ] [--] "
-"[<шлях>...]"
+"git history reword <коміт> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<ідентифікатор-ключа>]]"
+
+msgid ""
+"git history split <commit> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<key-id>]] [--] [<pathspec>...]"
+msgstr ""
+"git history split <коміт> [--dry-run] [--update-refs=(branches|head)] [--"
+"[no-]gpg-sign[=<ідентифікатор-ключа>]] [--] [<визначник-шляху>...]"
+
+msgid ""
+"git history squash [--dry-run] [--update-refs=(branches|head)] [--[no-]edit] "
+"[--[no-]gpg-sign[=<key-id>]] <revision-range>"
+msgstr ""
+"git history squash [--dry-run] [--update-refs=(branches|head)] [--[no-]edit] "
+"[--[no-]gpg-sign[=<ідентифікатор-ключа>]] <діапазон-ревізій>"
 
 #, c-format
 msgid ""
@@ -8458,6 +8525,9 @@ msgstr "не вдалося записати в \"%s\""
 #, c-format
 msgid "Aborting commit as launching the editor failed.\n"
 msgstr "Переривання коміту через невдалий запуск редактора.\n"
+
+msgid "GPG-sign rewritten commits"
+msgstr "підписати переписані коміти GPG-підписом"
 
 #, c-format
 msgid "unable to parse parent commit %s"
@@ -8496,10 +8566,6 @@ msgstr "не вдалося оновити посилання \"%s\": %s"
 #, c-format
 msgid "failed to commit ref transaction: %s"
 msgstr "не вдалося зробити коміт транзакціі посилання: %s"
-
-#, c-format
-msgid "unable to parse parent of %s"
-msgstr "не вдалося проаналізувати батька %s"
 
 #, c-format
 msgid ""
@@ -8609,6 +8675,88 @@ msgstr "команда очікує на комітоподібне"
 msgid "cannot split up merge commit"
 msgstr "неможливо розділити коміт злиття"
 
+#, c-format
+msgid "ignoring %s (%s): message body is empty"
+msgstr "ігнорування %s (%s): тіло допису порожнє"
+
+#, c-format
+msgid ""
+"squashing %s (%s) would overwrite 'squash!' message, please combine them "
+"using '--edit'"
+msgstr ""
+"зчавлювання %s (%s) перезаписало б допис \"squash!\"; будь ласка, обʼєднайте "
+"їх за допомогою \"--edit\""
+
+#, c-format
+msgid "cannot squash %s (%s) that does not target base commit without '--edit'"
+msgstr ""
+"неможливо зчавити %s (%s), що не націлений на базовий коміт, без \"--edit\""
+
+#, c-format
+msgid ""
+"squashing %s (%s) would discard its message, please combine them using '--"
+"edit'"
+msgstr ""
+"зчавлювання %s (%s) відкинуло б його допис; будь ласка, обʼєднайте їх за "
+"допомогою \"--edit\""
+
+#, c-format
+msgid "cannot squash %s (%s): its target is not being squashed"
+msgstr "неможливо зчавити %s (%s): його ціль не зчавлюється"
+
+msgid "ignoring rev-list options that would change how the range is walked"
+msgstr "ігнорування опцій rev-list, які змінили б спосіб проходження діапазону"
+
+msgid "not a '<base>..<tip>' revision range"
+msgstr "це не діапазон ревізій \"<база>..<верхівка>\""
+
+msgid "cannot squash down to root commit"
+msgstr "неможливо зчавити до кореневого коміту"
+
+msgid "cannot parse commit"
+msgstr "неможливо розібрати коміт"
+
+#, c-format
+msgid "parent %s of commit %s is outside the revision range"
+msgstr "батьківський коміт %s коміту %s перебуває поза діапазоном ревізій"
+
+msgid "the revision range is empty"
+msgstr "діапазон ревізій порожній"
+
+msgid "the revision range contains more than one tip commit"
+msgstr "діапазон ревізій містить більше одного коміту-верхівки"
+
+msgid "the revision range holds a single commit; nothing to squash"
+msgstr "діапазон ревізій містить один коміт; нічого зчавлювати"
+
+msgid "could not filter refs"
+msgstr "не вдалося відфільтрувати посилання"
+
+#, c-format
+msgid ""
+"the following branches cannot be rewritten as descendants of the squashed "
+"commit:%s"
+msgstr "наступні гілки не можна переписати як нащадків зчавленого коміту:%s"
+
+msgid ""
+"Use --update-refs=head to rewrite only the current branch and leave such "
+"branches untouched."
+msgstr ""
+"Використайте \"--update-refs=head\", щоб переписати лише поточну гілку і "
+"залишити такі гілки без змін."
+
+msgid "could not prepare the squash message"
+msgstr "не вдалося підготувати допис зчавлювання"
+
+msgid "edit the commit message"
+msgstr "редагувати допис до коміту"
+
+msgid "command expects a revision range"
+msgstr "команда очікує діапазон ревізій"
+
+msgid "failed writing squashed commit"
+msgstr "не вдалося записати зчавлений коміт"
+
 msgid "cannot resolve HEAD commit"
 msgstr "неможливо розпізнати коміт HEAD"
 
@@ -8623,7 +8771,7 @@ msgid "cannot drop merge commit: %s"
 msgstr "неможливо відкинути коміт злиття: %s"
 
 msgid "dropping this commit would overwrite local changes; aborting"
-msgstr "відкидання цього коміту перезапише локальні зміни; переривання"
+msgstr "відкидання цього коміту перезаписало б локальні зміни; переривання"
 
 msgid "failed to update references"
 msgstr "не вдалося оновити посилання"
@@ -8946,13 +9094,13 @@ msgstr "помилка fsck в об’єктах пакунка"
 msgid ""
 "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
 "         [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
-"         [--ref-format=<format>]\n"
+"         [--ref-storage-format=<format>] [--object-storage-format=<format>]\n"
 "         [-b <branch-name> | --initial-branch=<branch-name>]\n"
 "         [--shared[=<permissions>]] [<directory>]"
 msgstr ""
 "git init [-q | --quiet] [--bare] [--template=<шаблон-директорія>]\n"
 "         [--separate-git-dir <git-директорія>] [--object-format=<формат>]\n"
-"         [--ref-format=<формат>]\n"
+"         [--ref-storage-format=<формат>] [--object-storage-format=<формат>]\n"
 "         [-b <назва-гілки> | --initial-branch=<назва-гілки>]\n"
 "         [--shared[=<дозволи>]] [<директорія>]"
 
@@ -8993,6 +9141,22 @@ msgstr "Неможливо отримати доступ до робочого �
 
 msgid "--separate-git-dir incompatible with bare repository"
 msgstr "--separate-git-dir несумісна з порожнім сховищем"
+
+#, c-format
+msgid "Reinitialized existing shared Git repository in %s%s\n"
+msgstr "Переініціалізовано існуюче спільне Git сховище в %s%s\n"
+
+#, c-format
+msgid "Reinitialized existing Git repository in %s%s\n"
+msgstr "Переініціалізовано існуюче Git сховище в %s%s\n"
+
+#, c-format
+msgid "Initialized empty shared Git repository in %s%s\n"
+msgstr "Ініціалізовано порожнє спільне Git сховище в %s%s\n"
+
+#, c-format
+msgid "Initialized empty Git repository in %s%s\n"
+msgstr "Ініціалізовано порожнє Git сховище в %s%s\n"
 
 msgid ""
 "git interpret-trailers [--in-place] [--trim-empty]\n"
@@ -9404,6 +9568,12 @@ msgstr ""
 "показувати зміни проти <визначник-посилання> у супровідному листі або "
 "окремій латці"
 
+msgid "note"
+msgstr "нотатка"
+
+msgid "override notes behavior for the range diff"
+msgstr "перевизначити поведінку нотаток для різниці діапазонів"
+
 msgid "percentage by which creation is weighted"
 msgstr "відсоток, за яким зважується створення"
 
@@ -9569,12 +9739,14 @@ msgstr ""
 msgid ""
 "git ls-remote [--branches] [--tags] [--refs] [--upload-pack=<exec>]\n"
 "              [-q | --quiet] [--exit-code] [--get-url] [--sort=<key>]\n"
-"              [--symref] [<repository> [<patterns>...]]"
+"              [--symref] [--show-object-format]\n"
+"              [<repository> [<patterns>...]]"
 msgstr ""
 "git ls-remote [--branches] [--tags] [--refs] [--upload-pack=<виконавчий-"
 "файл>]\n"
 "              [-q | --quiet] [--exit-code] [--get-url] [--sort=<ключ>]\n"
-"              [--symref] [<сховище> [<шаблони>...]]"
+"              [--symref] [--show-object-format]\n"
+"              [<сховище> [<шаблони>...]]"
 
 msgid "do not print remote URL"
 msgstr "не виводити віддалену URL-адресу"
@@ -9605,6 +9777,9 @@ msgstr "вийти з кодом виходу 2, якщо не знайдено 
 
 msgid "show underlying ref in addition to the object pointed by it"
 msgstr "показувати базове посилання на додаток до об’єкта, на який воно вказує"
+
+msgid "show the object format used by the remote repository"
+msgstr "показати формат обʼєктів, який використовує віддалене сховище"
 
 msgid "git ls-tree [<options>] <tree-ish> [<path>...]"
 msgstr "git ls-tree [<опції>] <деревоподібне-джерело> [<шлях>...]"
@@ -12441,8 +12616,10 @@ msgstr "неможливо встановити чергу оновлення ж
 msgid "cannot commit reflog update: %s"
 msgstr "неможливо зробити коміт оновлення журналу посилань: %s"
 
-msgid "git refs migrate --ref-format=<format> [--no-reflog] [--dry-run]"
-msgstr "git refs migrate --ref-format=<формат> [--no-reflog] [--dry-run]"
+msgid ""
+"git refs migrate --ref-storage-format=<format> [--no-reflog] [--dry-run]"
+msgstr ""
+"git refs migrate --ref-storage-format=<формат> [--no-reflog] [--dry-run]"
 
 msgid "git refs verify [--strict] [--verbose]"
 msgstr "git refs verify [--strict] [--verbose]"
@@ -12476,8 +12653,8 @@ msgid "git refs rename [--message=<reason>] <old-ref> <new-ref>"
 msgstr ""
 "git refs rename [--message=<причина>] <старе-посилання> <нове-посилання>"
 
-msgid "specify the reference format to convert to"
-msgstr "вкажіть формат посилання, в який потрібно конвертувати"
+msgid "specify the reference storage format to convert to"
+msgstr "вказати формат зберігання посилань, у який потрібно конвертувати"
 
 msgid "perform a non-destructive dry-run"
 msgstr "виконати неруйнівний пробний запуск"
@@ -12485,8 +12662,8 @@ msgstr "виконати неруйнівний пробний запуск"
 msgid "drop reflogs entirely during the migration"
 msgstr "повністю видалити журнал посилань під час міграції"
 
-msgid "missing --ref-format=<format>"
-msgstr "відсутній --ref-format=<формат>"
+msgid "missing --ref-storage-format=<format>"
+msgstr "відсутній --ref-storage-format=<формат>"
 
 #, c-format
 msgid "repository already uses '%s' format"
@@ -12563,6 +12740,42 @@ msgstr "посилання не існує: \"%s\""
 #, c-format
 msgid "reference already exists: '%s'"
 msgstr "посилання вже існує: \"%s\""
+
+msgid "Reference database"
+msgstr "База даних посилань"
+
+msgid "migrate the reference database to a different format"
+msgstr "мігрувати базу даних посилань в інший формат"
+
+msgid "verify the consistency of the reference database"
+msgstr "перевірити узгодженість бази даних посилань"
+
+msgid "optimize the reference database"
+msgstr "оптимізувати базу даних посилань"
+
+msgid "Reading references"
+msgstr "Читання посилань"
+
+msgid "list references"
+msgstr "показати список посилань"
+
+msgid "check whether a reference exists"
+msgstr "перевірити, чи існує посилання"
+
+msgid "Writing references"
+msgstr "Запис посилань"
+
+msgid "create a new reference"
+msgstr "створити нове посилання"
+
+msgid "delete a reference"
+msgstr "видалити посилання"
+
+msgid "update an existing reference"
+msgstr "оновити наявне посилання"
+
+msgid "rename a reference"
+msgstr "перейменувати посилання"
 
 msgid ""
 "git remote add [-t <branch>] [-m <master>] [-f] [--tags | --no-tags] [--"
@@ -13162,7 +13375,7 @@ msgid "only show which objects would be dropped"
 msgstr "лише показати, які обʼєкти було б відкинуто"
 
 msgid "--dry-run only takes effect with --drop-filtered"
-msgstr "--dry-run має сенс тільки з --drop-filtered"
+msgstr "--dry-run діє лише разом із --drop-filtered"
 
 msgid "--drop-filtered requires --filter"
 msgstr "--drop-filtered потребує --filter"
@@ -13262,7 +13475,7 @@ msgid "unable to open %s for reading"
 msgstr "не вдалося відкрити %s для читання"
 
 msgid "unable to spawn mktree"
-msgstr "не вдалося породити mktree"
+msgstr "не вдалося запустити mktree"
 
 msgid "unable to read from mktree"
 msgstr "не вдалося прочитати з mktree"
@@ -13540,6 +13753,9 @@ msgstr ""
 msgid "register clean resolutions in index"
 msgstr "зареєструвати чисті вирішення в індексі"
 
+msgid "skip gc while another process holds the lock"
+msgstr "пропустити gc, поки інший процес утримує блокування"
+
 msgid "'git rerere forget' without paths is deprecated"
 msgstr "команда \"git rerere forget\" без шляхів застаріла"
 
@@ -13660,6 +13876,10 @@ msgid "Could not write new index file."
 msgstr "Не вдалося записати новий індексний файл."
 
 #, c-format
+msgid "unknown --connectivity-check mode '%s'"
+msgstr "невідомий --connectivity-check режим \"%s\""
+
+#, c-format
 msgid "unable to get disk usage of %s"
 msgstr "не вдалося отримати дані про використання диска %s"
 
@@ -13680,6 +13900,9 @@ msgstr "rev-list не підтримує відображення нотаток
 #, c-format
 msgid "marked counting and '%s' cannot be used together"
 msgstr "позначений підрахунок та \"%s\" не можна використовувати разом"
+
+msgid "connectivity check failed"
+msgstr "перевірка звʼязності завершилася невдало"
 
 msgid "git rev-parse --parseopt [<options>] -- [<args>...]"
 msgstr "git rev-parse --parseopt [<опції>] -- [<аргументи>...]"
@@ -13808,9 +14031,6 @@ msgstr "пропустити поточний коміт і продовжити
 
 msgid "don't automatically commit"
 msgstr "не комітити автоматично"
-
-msgid "edit the commit message"
-msgstr "редагувати допис до коміту"
 
 msgid "parent-number"
 msgstr "номер батька"
@@ -14472,15 +14692,11 @@ msgstr ""
 msgid "cannot apply a stash in the middle of a merge"
 msgstr "неможливо застосувати схов посеред злиття"
 
-#, c-format
-msgid "could not generate diff %s^!."
-msgstr "не вдалося згенерувати різницю %s^!."
+msgid "index merge failed"
+msgstr "не вдалося злити індекс"
 
 msgid "conflicts in index. Try without --index."
 msgstr "конфлікти в індексі. Спробуйте без --index."
-
-msgid "could not save index tree"
-msgstr "не вдалося зберегти дерево індекса"
 
 #, c-format
 msgid "Merging %s with %s"
@@ -14582,11 +14798,11 @@ msgstr ""
 msgid "Did you forget to 'git add'?"
 msgstr "Ви забули \"git add\"?"
 
-msgid "No local changes to save"
-msgstr "Немає локальних змін для збереження"
-
 msgid "Cannot initialize stash"
 msgstr "Неможливо ініціалізувати схов"
+
+msgid "No local changes to save"
+msgstr "Немає локальних змін для збереження"
 
 msgid "Cannot save the current status"
 msgstr "Неможливо зберегти поточний стан"
@@ -15778,6 +15994,15 @@ msgstr "компонент"
 msgid "which URL component to extract"
 msgstr "який компонент URL-адреси слід витягти"
 
+msgid "git var [-z] -l"
+msgstr "git var [-z] -l"
+
+msgid "git var [-z] <variable>..."
+msgstr "git var [-z] <змінна>..."
+
+msgid "list all variables"
+msgstr "показати всі змінні"
+
 msgid "git verify-commit [-v | --verbose] [--raw] <commit>..."
 msgstr "git verify-commit [-v | —verbose] [--raw] <коміт>..."
 
@@ -16264,7 +16489,7 @@ msgid "unable to dup bundle descriptor"
 msgstr "не вдалося продублювати дескриптор пакунка"
 
 msgid "Could not spawn pack-objects"
-msgstr "Не вдалося розмножити об’єкти пакунків"
+msgstr "Не вдалося запустити pack-objects"
 
 msgid "pack-objects died"
 msgstr "pack-objects завершився невдало"
@@ -16876,6 +17101,9 @@ msgstr "Браузер сховища Git"
 msgid "Map author/committer names and/or E-Mail addresses"
 msgstr "Зробити мапу імен авторів/комітерів та/або адрес електронної пошти"
 
+msgid "Guide to handling merge conflicts"
+msgstr "Посібник з обробки конфліктів злиття"
+
 msgid "Defining submodule properties"
 msgstr "Визначення властивостей підмодулів"
 
@@ -16906,14 +17134,14 @@ msgstr "Схема Git сховища"
 msgid "Specifying revisions and ranges for Git"
 msgstr "Визначення ревізій та діапазонів для Git"
 
+msgid "Git's security boundary"
+msgstr "Межа безпеки Git"
+
 msgid "Mounting one repository inside another"
 msgstr "Монтування одного сховища всередині іншого"
 
-msgid "A tutorial introduction to Git"
-msgstr "Навчальний вступ до Git"
-
-msgid "A tutorial introduction to Git: part two"
-msgstr "Навчальний вступ до Git: частина друга"
+msgid "Introduction to Git for beginners"
+msgstr "Вступ до Git для початківців"
 
 msgid "Git web interface (web frontend to Git repositories)"
 msgstr "Веб-інтерфейс Git (веб-фронтенд до сховищ Git)"
@@ -17709,6 +17937,10 @@ msgid "no multi-line comment allowed: '%s'"
 msgstr "багаторядкові коментарі не дозволяються: \"%s\""
 
 #, c-format
+msgid "file %s unwritable"
+msgstr "файл %s недоступний для запису"
+
+#, c-format
 msgid "could not lock config file %s"
 msgstr "не вдалося зафіксувати файл конфігурації %s"
 
@@ -17748,10 +17980,6 @@ msgstr "неприпустима назва секції: %s"
 msgid "refusing to work with overly long line in '%s' on line %<PRIuMAX>"
 msgstr ""
 "відмовлено в роботі з занадто довгим рядком у \"%s\", рядок  %<PRIuMAX>"
-
-#, c-format
-msgid "missing value for '%s'"
-msgstr "відсутнє значення для \"%s\""
 
 msgid "the remote end hung up upon initial contact"
 msgstr "віддалене призначеня відключилося при першому контакті"
@@ -17798,6 +18026,17 @@ msgstr "неприпустимий пакет"
 #, c-format
 msgid "protocol error: unexpected '%s'"
 msgstr "помилка протоколу: неочікуване \"%s\""
+
+#, c-format
+msgid "remote advertised invalid symref-target '%s', ignoring"
+msgstr ""
+"віддалене сховище оголосило неприпустиму ціль символьного посилання \"%s\", "
+"ігнорується"
+
+#, c-format
+msgid "remote advertised invalid ref name '%s', ignoring"
+msgstr ""
+"віддалене сховище оголосило неприпустиму назву посилання \"%s\", ігнорується"
 
 #, c-format
 msgid "unknown object format '%s' specified by server"
@@ -17905,6 +18144,12 @@ msgstr "дивна назва шляху \"%s\" заблокована"
 
 msgid "unable to fork"
 msgstr "неможливо розгалужити"
+
+#, c-format
+msgid "unknown transfer.connectivityCheck algorithm '%s', using 'full'"
+msgstr ""
+"невідомий алгоритм transfer.connectivityCheck \"%s\", використовується "
+"\"full\""
 
 msgid "Could not run 'git rev-list'"
 msgstr "Не вдалося запустити \"git rev-list\""
@@ -18139,8 +18384,11 @@ msgid "island regex from config has too many capture groups (max=%d)"
 msgstr "регвир острова з конфігурації має забагато груп захоплення (max=%d)"
 
 #, c-format
-msgid "Marked %d islands, done.\n"
-msgstr "Позначено %d островів, готово.\n"
+msgid "Marked %d island, done.\n"
+msgid_plural "Marked %d islands, done.\n"
+msgstr[0] "Позначено %d острів, готово.\n"
+msgstr[1] "Позначено %d острови, готово.\n"
+msgstr[2] "Позначено %d островів, готово.\n"
 
 #, c-format
 msgid "invalid --%s value '%s'"
@@ -18327,6 +18575,10 @@ msgstr "неприпустимий режим \"%s\" у --color-moved-ws"
 #, c-format
 msgid "invalid argument to %s"
 msgstr "неприпустимий аргумент до %s"
+
+#, c-format
+msgid "invalid argument to --follow: '%s'"
+msgstr "неприпустимий аргумент до --follow: \"%s\""
 
 #, c-format
 msgid "invalid regex given to -I: '%s'"
@@ -18517,6 +18769,9 @@ msgstr "вимкнути виявлення перейменування"
 
 msgid "use empty blobs as rename source"
 msgstr "використовувати порожні blobs як джерело перейменування"
+
+msgid "merges"
+msgstr "злиття"
 
 msgid "continue listing the history of a file beyond renames"
 msgstr "продовжити виведення історії файлу після перейменування"
@@ -18835,6 +19090,10 @@ msgid "must be one of nothing, matching, simple, upstream or current"
 msgstr "має бути одним з nothing, matching, simple, upstream або current"
 
 #, c-format
+msgid "value for '%s' exceeds maximum of %d"
+msgstr "значення для \"%s\" перевищує максимум %d"
+
+#, c-format
 msgid "too many args to run %s"
 msgstr "забагато аргументів для запуску %s"
 
@@ -18852,7 +19111,7 @@ msgid "object-info: expected %<PRIuMAX> attributes, got %<PRIuMAX>"
 msgstr "object-info: очікувалось %<PRIuMAX> атрибутів, отримано %<PRIuMAX>"
 
 msgid "object-info: unrequested 'size' attribute"
-msgstr "object-info: незапитаний атрибут \"size\""
+msgstr "object-info: незапитуваний атрибут \"size\""
 
 msgid "object-info: duplicate 'size' attribute"
 msgstr "object-info: дубльований атрибут \"size\""
@@ -19700,8 +19959,8 @@ msgid ""
 "git imap-send [-v] [-q] [--[no-]curl] [--[no-]draft] [(--folder|-f) "
 "<folder>] < <mbox>"
 msgstr ""
-"git imap-send [-v] [-q] [--[no-]curl] [--[no-]draft] [(--folder|-f) "
-"<директорія>] < <mbox>"
+"git imap-send [-v] [-q] [--[no-]curl] [--[no-]draft] [(--folder|-f) <тека>] "
+"< <mbox>"
 
 msgid "no IMAP host specified"
 msgstr "не вказано хост IMAP"
@@ -19714,14 +19973,14 @@ msgstr ""
 "(наприклад, \"git config imap.host imaps://imap.example.com\")"
 
 msgid "no IMAP folder specified"
-msgstr "не вказано директорію IMAP"
+msgstr "не вказано теку IMAP"
 
 msgid ""
 "set the target folder with 'git config imap.folder <folder>'.\n"
 "(e.g., 'git config imap.folder Drafts')"
 msgstr ""
-"встановіть цільову директорію за допомогою команди \"git config imap.folder "
-"<директорія>\".\n"
+"встановіть цільову теку за допомогою команди \"git config imap.folder "
+"<тека>\".\n"
 "(наприклад, \"git config imap.folder Drafts\")"
 
 msgid "'auto' filter not supported by this command"
@@ -19837,12 +20096,16 @@ msgid "unable to create temporary object directory"
 msgstr "не вдалося створити тимчасову директорію обʼєкта"
 
 #, c-format
-msgid "could not write loose object index %s"
+msgid "failed to write loose object index %s"
 msgstr "не вдалося записати індекс вільного обʼєкта %s"
 
 #, c-format
-msgid "failed to write loose object index %s"
-msgstr "не вдалося записати індекс вільного обʼєкта %s"
+msgid "unable to read loose object index %s"
+msgstr "не вдалося прочитати індекс вільного обʼєкта %s"
+
+#, c-format
+msgid "unable to lock %s"
+msgstr "не вдалося заблокувати %s"
 
 #, c-format
 msgid "unexpected line: '%s'"
@@ -19857,6 +20120,10 @@ msgstr "виявлено цитований CRLF"
 #, c-format
 msgid "unable to format message: %s"
 msgstr "не вдалося відформатувати допис: %s"
+
+#, c-format
+msgid "unable to close %s"
+msgstr "не вдалося закрити %s"
 
 #, c-format
 msgid "invalid marker-size '%s', expecting an integer"
@@ -20200,9 +20467,6 @@ msgstr "у бажаного пакунка \"%s\" закінчився терм�
 msgid "no pack files to index."
 msgstr "немає файлів пакунків для індексації."
 
-msgid "refusing to write multi-pack .bitmap without any objects"
-msgstr "відмовлено в записі мультіпакункового .bitmap без обʼєктів"
-
 msgid "unable to create temporary MIDX layer"
 msgstr "не вдалося створити тимчасовий шар MIDX"
 
@@ -20333,6 +20597,10 @@ msgstr ""
 
 msgid "multi-pack-index large offset out of bounds"
 msgstr "large offset multi-pack-index виходить за межі"
+
+#, c-format
+msgid "bad pack-int-id: %<PRIu32> (%<PRIu32> total packs)"
+msgstr "невірний pack-int-id: %<PRIu32> (%<PRIu32> всього пакунків)"
 
 #, c-format
 msgid "failed to clear multi-pack-index chain at %s"
@@ -20521,8 +20789,27 @@ msgstr "не вдалося розібрати тип з заголовка \"%s
 msgid "unable to unpack contents of %s"
 msgstr "не вдалося розпакувати вміст %s"
 
+#, c-format
+msgid "unable to create '%s'"
+msgstr "не вдалося створити \"%s\""
+
+#, c-format
+msgid "unable to write '%s'"
+msgstr "не вдалося записати \"%s\""
+
+#, c-format
+msgid "unable to close '%s'"
+msgstr "не вдалося закрити \"%s\""
+
+msgid "unable to lock packfiles"
+msgstr "не вдалося заблокувати файли пакунків"
+
 msgid "unable to migrate temporary objects"
 msgstr "не вдалося перенести тимчасові обʼєкти"
+
+#, c-format
+msgid "unable to create temporary object directory in %s"
+msgstr "не вдалося створити тимчасову директорію обʼєктів у %s"
 
 #. TRANSLATORS: This is a line of ambiguous object
 #. output shown when we cannot look up or parse the
@@ -20701,20 +20988,6 @@ msgid "hash mismatch %s"
 msgstr "невідповідність хешу %s"
 
 #, c-format
-msgid "object directory %s does not exist; check .git/objects/info/alternates"
-msgstr "директорія об’єкта %s не існує; перевірте .git/objects/info/alternates"
-
-#, c-format
-msgid "unable to normalize alternate object path: %s"
-msgstr "не вдалося нормалізувати шлях запозиченого обʼєкта: %s"
-
-#, c-format
-msgid "%s: ignoring alternate object stores, nesting too deep"
-msgstr ""
-"%s: ігнорування місць збереження запозичених об’єктів, надто глибока "
-"вкладеність"
-
-#, c-format
 msgid "path '%s' does not exist"
 msgstr "шлях \"%s\" не існує"
 
@@ -20733,10 +21006,6 @@ msgstr "сховище посилання \"%s\" є неглибоким"
 #, c-format
 msgid "reference repository '%s' is grafted"
 msgstr "сховище посилання \"%s\" прищеплено"
-
-#, c-format
-msgid "could not find object directory matching %s"
-msgstr "не вдалося знайти директорію обʼєктів, що відповідає %s"
 
 #, c-format
 msgid "invalid line while parsing alternate refs: %s"
@@ -20771,8 +21040,29 @@ msgstr "не вдалося виконати fdopen для файла блоку
 msgid "unable to read alternates file"
 msgstr "не вдалося прочитати файл запозичених обʼєктів"
 
-msgid "unable to move new alternates file into place"
-msgstr "не вдалося перемістити файл нових запозичених обʼєктів на місце"
+msgid "unable to write alternates file"
+msgstr "не вдалося записати файл запозичених обʼєктів"
+
+msgid "unable to commit alternates file"
+msgstr "не вдалося завершити запис файлу запозичених обʼєктів"
+
+#, c-format
+msgid "object directory %s does not exist; check .git/objects/info/alternates"
+msgstr "директорія об’єкта %s не існує; перевірте .git/objects/info/alternates"
+
+#, c-format
+msgid "unable to normalize alternate object path: %s"
+msgstr "не вдалося нормалізувати шлях запозиченого обʼєкта: %s"
+
+#, c-format
+msgid "unable to read alternates file '%s'"
+msgstr "не вдалося прочитати файл запозичених обʼєктів \"%s\""
+
+#, c-format
+msgid "%s: ignoring alternate object stores, nesting too deep"
+msgstr ""
+"%s: ігнорування місць збереження запозичених об’єктів, надто глибока "
+"вкладеність"
 
 msgid ""
 "There are too many unreachable loose objects; run 'git prune' to remove them."
@@ -20785,7 +21075,7 @@ msgid "pack-objects died of signal %d"
 msgstr "pack-objects завершився через сигнал %d"
 
 msgid "could not spawn pack-objects"
-msgstr "не вдалося розмножити pack-objects"
+msgstr "не вдалося запустити pack-objects"
 
 msgid "error writing to pack-objects"
 msgstr "помилка запису в pack-objects"
@@ -20885,16 +21175,16 @@ msgid "invalid rev-index for pack '%s'"
 msgstr "неприпустимий rev-index для \"%s\""
 
 msgid "object database transaction already pending"
-msgstr "транзакція бази даних обʼєктів уже очікує виконання"
+msgstr "транзакція бази даних обʼєктів уже виконується"
 
-msgid "failed to start ODB transaction"
-msgstr "не вдалося розпочати транзакцію ODB"
+msgid "failed to start object transaction"
+msgstr "не вдалося розпочати транзакцію обʼєктів"
 
-msgid "failed to commit ODB transaction"
-msgstr "не вдалося зробити коміт транзакції ODB"
+msgid "failed to commit object transaction"
+msgstr "не вдалося зробити коміт транзакції обʼєктів"
 
-msgid "failed to finalize ODB transaction"
-msgstr "не вдалося завершити транзакцію ODB"
+msgid "failed to finalize object transaction"
+msgstr "не вдалося завершити транзакцію обʼєктів"
 
 #, c-format
 msgid "duplicate entry when writing bitmap index: %s"
@@ -21270,6 +21560,13 @@ msgstr " <%s>"
 msgid "..."
 msgstr "..."
 
+msgid "-NUM"
+msgstr "-NUM"
+
+#, c-format
+msgid "opposite of --no-%s"
+msgstr "протилежне --no-%s"
+
 #, c-format
 msgid "usage: %s"
 msgstr "використання: %s"
@@ -21307,13 +21604,6 @@ msgstr "%*s%s"
 #, c-format
 msgid "    %s"
 msgstr "    %s"
-
-msgid "-NUM"
-msgstr "-NUM"
-
-#, c-format
-msgid "opposite of --no-%s"
-msgstr "протилежне --no-%s"
 
 msgid "expiry-date"
 msgstr "закінчення строку дії"
@@ -21516,9 +21806,6 @@ msgstr "не вдалося розібрати --pretty формат"
 msgid "%s is not supported by this command"
 msgstr "ця команда не підтримує %s"
 
-msgid "lazy fetching disabled; some objects may not be available"
-msgstr "лінива вибірка вимкнена; деякі обʼєкти можуть бути недоступні"
-
 msgid "promisor-remote: unable to fork off fetch subprocess"
 msgstr "promisor-remote: не вдалося розгалужити підпроцес отримання"
 
@@ -21531,6 +21818,17 @@ msgstr "promisor-remote: не вдалося закрити stdin для під�
 #, c-format
 msgid "promisor remote name cannot begin with '/': %s"
 msgstr "назва віддаленого promisor не може починатися з \"/\": %s"
+
+msgid "lazy fetching disabled; some objects may not be available"
+msgstr "лінива вибірка вимкнена; деякі обʼєкти можуть бути недоступні"
+
+#, c-format
+msgid ""
+"too many nested lazy fetches (%d); is a promisor remote pointing at the "
+"repository itself?"
+msgstr ""
+"забагато вкладених лінивих вибірок (%d); чи вказує віддалений promisor на "
+"саме це сховище?"
 
 #, c-format
 msgid "could not fetch %s from promisor remote"
@@ -21753,6 +22051,10 @@ msgid "unable to enumerate additional recent objects"
 msgstr "не вдалося перерахувати додаткові нещодавні обʼєкти"
 
 #, c-format
+msgid "index entry path is too long (%<PRIuMAX> bytes)"
+msgstr "шлях запису індексу занадто довгий (%<PRIuMAX> байтів)"
+
+#, c-format
 msgid "remove '%s'\n"
 msgstr "видалити \"%s\"\n"
 
@@ -21919,6 +22221,9 @@ msgstr ""
 "Ви можете виправити це командою \"git rebase --edit-todo\", а потім "
 "запустити \"git rebase --continue\".\n"
 "Або ви можете перервати перебазування за допомогою \"git rebase --abort\".\n"
+
+msgid "missing value for option rebase.missingCommitsCheck. Ignoring."
+msgstr "відсутнє значення для опції rebase.missingCommitsCheck. Ігнорується."
 
 #, c-format
 msgid ""
@@ -22867,6 +23172,10 @@ msgstr ""
 "шлях призначення надсилання \"%s\" на віддаленому \"%s\" не має гілки "
 "локального відстежування"
 
+msgid "cannot resolve 'simple' push to a single destination"
+msgstr ""
+"неможливо розвʼязати \"simple\" надсилання до єдиного пункту призначення"
+
 #, c-format
 msgid "branch '%s' has no remote for pushing"
 msgstr "гілка \"%s\" не має віддаленого призначення для надсилання"
@@ -22877,10 +23186,6 @@ msgstr "надіслані визначники посилань для \"%s\" �
 
 msgid "push has no destination (push.default is 'nothing')"
 msgstr "надсилання не має призначення (push.default дорівнює \"nothing\")"
-
-msgid "cannot resolve 'simple' push to a single destination"
-msgstr ""
-"неможливо розвʼязати \"simple\" надсилання до єдиного пункту призначення"
 
 #, c-format
 msgid "couldn't find remote ref %s"
@@ -22980,6 +23285,10 @@ msgstr ""
 "  (використовуйте команду \"git branch --unset-upstream\", щоб виправити)\n"
 
 #, c-format
+msgid "'%s' is not a valid refname"
+msgstr "\"%s\" не є припустимою назвою посилання"
+
+#, c-format
 msgid "cannot parse expected object name '%s'"
 msgstr "неможливо розібрати очікувану назву обʼєкту \"%s\""
 
@@ -23022,12 +23331,12 @@ msgstr ""
 msgid "unexpected MIDX output: '%s'"
 msgstr "неочікуваний результат MIDX: '%s'"
 
+msgid "too many objects in MIDX compaction step"
+msgstr "занадто багато об’єктів на етапі ущільнення MIDX"
+
 #, c-format
 msgid "could not load pack %<PRIu32> from MIDX"
 msgstr "не вдалося завантажити пакунок %<PRIu32> з MIDX"
-
-msgid "too many objects in MIDX compaction step"
-msgstr "занадто багато об’єктів на етапі ущільнення MIDX"
 
 #, c-format
 msgid "could not find preferred pack for MIDX %s"
@@ -23125,10 +23434,6 @@ msgstr "\"--linearize\" неможливо використовувати з к�
 msgid "'--ref' cannot be used with multiple revision ranges"
 msgstr "\"--ref\" неможливо використовувати з кількома діапазонами ревізій"
 
-#, c-format
-msgid "'%s' is not a valid refname"
-msgstr "\"%s\" не є припустимою назвою посилання"
-
 msgid "compatibility hash algorithm support requires Rust"
 msgstr "підтримка алгоритму хешування сумісності вимагає використання Rust"
 
@@ -23157,6 +23462,10 @@ msgstr "запис \"%s\" завершився невдало"
 #, c-format
 msgid "Staged '%s' using previous resolution."
 msgstr "Індексовано \"%s\" з використанням попереднього вирішення."
+
+#, c-format
+msgid "could not copy resolution for '%s'"
+msgstr "не вдалося скопіювати вирішення для \"%s\""
 
 #, c-format
 msgid "Recorded resolution for '%s'."
@@ -23220,12 +23529,9 @@ msgstr "resolve-undo записує \"%s\", який відсутній"
 msgid "%s exists but is a symbolic ref"
 msgstr "%s існує але є символьним посиланням"
 
-msgid ""
-"--merge requires one of the pseudorefs MERGE_HEAD, CHERRY_PICK_HEAD, "
-"REVERT_HEAD or REBASE_HEAD"
+msgid "--merge requires an ongoing merge, cherry-pick, revert or rebase"
 msgstr ""
-"--merge вимагає одне з псевдопосилань MERGE_HEAD, CHERRY_PICK_HEAD, "
-"REVERT_HEAD або REBASE_HEAD"
+"--merge потребує поточного злиття, висмикування, вивертання або перебазування"
 
 #, c-format
 msgid "could not get commit for --ancestry-path argument %s"
@@ -24460,8 +24766,8 @@ msgid "failed to stat '%*s%s%s'"
 msgstr "не вдалося записати \"%*s%s%s\""
 
 #, c-format
-msgid "safe.directory '%s' not absolute"
-msgstr "safe.directory \"%s\" не є абсолютною"
+msgid "%s '%s' not absolute"
+msgstr "%s \"%s\" не є абсолютним"
 
 #, c-format
 msgid ""
@@ -24513,6 +24819,10 @@ msgstr ""
 #, c-format
 msgid "unknown ref storage format: '%s'"
 msgstr "невідомий формат зберігання посилань \"%s\""
+
+#, c-format
+msgid "unknown object storage format: '%s'"
+msgstr "невідомий формат зберігання обʼєктів: \"%s\""
 
 #, c-format
 msgid ""
@@ -24579,33 +24889,46 @@ msgstr "не вдалося перемістити %s на %s"
 msgid "attempt to reinitialize repository with different hash"
 msgstr "спроба переініціалізувати сховище з іншим хеш-алгоритмом"
 
+#, c-format
+msgid "unknown ref storage format specified via command line: '%s'"
+msgstr ""
+"невідомий формат зберігання посилань, вказаний у командному рядку: \"%s\""
+
+#, c-format
+msgid "unknown ref storage format specified via %s: '%s'"
+msgstr "невідомий формат зберігання посилань, вказаний через %s: \"%s\""
+
+#, c-format
+msgid "unknown object storage format specified via command line: '%s'"
+msgstr ""
+"невідомий формат зберігання обʼєктів, вказаний у командному рядку: \"%s\""
+
+#, c-format
+msgid "unknown object storage format specified via %s: '%s'"
+msgstr "невідомий формат зберігання обʼєктів, вказаний через %s: \"%s\""
+
 msgid ""
 "attempt to reinitialize repository with different reference storage format"
 msgstr "спроба переініціалізувати сховище з іншим форматом зберігання"
+
+msgid ""
+"attempt to reinitialize repository with different reference storage payload"
+msgstr "спроба переініціалізувати сховище з іншим payload зберігання посилань"
+
+msgid "attempt to reinitialize repository with different object storage format"
+msgstr "спроба переініціалізувати сховище з іншим форматом зберігання обʼєктів"
+
+msgid ""
+"attempt to reinitialize repository with different object storage payload"
+msgstr "спроба переініціалізувати сховище з іншим payload зберігання обʼєктів"
 
 #, c-format
 msgid "%s already exists"
 msgstr "%s вже існує"
 
 #, c-format
-msgid "Reinitialized existing shared Git repository in %s%s\n"
-msgstr "Переініціалізовано існуюче спільне Git сховище в %s%s\n"
-
-#, c-format
-msgid "Reinitialized existing Git repository in %s%s\n"
-msgstr "Переініціалізовано існуюче Git сховище в %s%s\n"
-
-#, c-format
-msgid "Initialized empty shared Git repository in %s%s\n"
-msgstr "Ініціалізовано порожнє спільне Git сховище в %s%s\n"
-
-#, c-format
-msgid "Initialized empty Git repository in %s%s\n"
-msgstr "Ініціалізовано порожнє Git сховище в %s%s\n"
-
-#, c-format
-msgid "unrecognized value for '%s': '%s'"
-msgstr "нерозпізнане значення для \"%s\": \"%s\""
+msgid "unrecognized value for '%s': '%.*s'"
+msgstr "нерозпізнане значення для \"%s\": \"%.*s\""
 
 #, c-format
 msgid "index entry is a directory, but not sparse (%08x)"
@@ -24869,8 +25192,9 @@ msgstr ""
 "\"%s\" до\n"
 "\"%s\"\n"
 
-msgid "could not start ls-files in .."
-msgstr "не вдалося запустити ls-файли в .."
+#, c-format
+msgid "could not start ls-files in %s"
+msgstr "не вдалося запустити ls-files у %s"
 
 #, c-format
 msgid "ls-tree returned unexpected return code %d"
@@ -24962,6 +25286,9 @@ msgstr "забагато комітів позначено як досяжні"
 #, c-format
 msgid "could not find MIDX with checksum %s"
 msgstr "не вдалося знайти MIDX із контрольною сумою %s"
+
+msgid "failed to load pack entry"
+msgstr "не вдалося завантажити запис пакунка"
 
 msgid "could not determine MIDX preferred pack"
 msgstr "не вдалося визначити бажаний пакунок MIDX"
@@ -25095,7 +25422,7 @@ msgid "unable to find remote helper for '%s'"
 msgstr "не вдалося знайти віддаленого помічника для \"%s\""
 
 msgid "can't dup helper output fd"
-msgstr "неможливо зробити копію дескриптора файла виводу помічника"
+msgstr "неможливо продублювати дескриптор файлу виводу помічника"
 
 #, c-format
 msgid ""
@@ -25117,7 +25444,7 @@ msgid "%s also locked %s"
 msgstr "%s також заблокувало %s"
 
 msgid "could not dup helper output fd"
-msgstr "не вдалося скопіювати дескриптор файлу виводу помічника"
+msgstr "не вдалося продублювати дескриптор файлу виводу помічника"
 
 msgid "couldn't run fast-import"
 msgstr "не вдалося запустити fast-import"
@@ -25335,6 +25662,20 @@ msgstr "не вдалося отримати список адрес пакет�
 
 msgid "operation not supported by protocol"
 msgstr "операція не підтримується протоколом"
+
+#, c-format
+msgid "missing %s object %s"
+msgstr "відсутній %s обʼєкт %s"
+
+#, c-format
+msgid "unable to read %s object %s"
+msgstr "не вдалося прочитати %s обʼєкт %s"
+
+msgid "exceeded maximum allowed tree depth"
+msgstr "перевищено максимально дозволену глибину дерева"
+
+msgid "cycle detected in incoming commit graph"
+msgstr "виявлено цикл у вхідному коміт-графі"
 
 msgid "too-short tree object"
 msgstr "занадто короткий обʼєкт дерева"
@@ -25660,8 +26001,8 @@ msgstr ""
 "- перевірте, що інші пропонують як заміну у розсилці:\n"
 "  https://lore.kernel.org/git/?q=%s\n"
 "\n"
-"- надішліть електронного листа на адресу <git@vger.kernel.org> з проханням "
-"про допомогу, лише якщо\n"
+"- надішліть електронний лист на адресу <git@vger.kernel.org> з проханням про "
+"допомогу, лише якщо\n"
 "  пропозиції інших вам не підходять.\n"
 "\n"
 
@@ -25770,10 +26111,6 @@ msgstr "не вдалося встановити параметр extensions.rel
 #, c-format
 msgid "could not setenv '%s'"
 msgstr "не вдалося встановити змінну оточення \"%s\""
-
-#, c-format
-msgid "unable to create '%s'"
-msgstr "не вдалося створити \"%s\""
 
 #, c-format
 msgid "could not open '%s' for reading and writing"
@@ -25941,8 +26278,8 @@ msgstr ""
 msgid "You have unmerged paths."
 msgstr "У вас є незлиті шляхи."
 
-msgid "  (fix conflicts and run \"git commit\")"
-msgstr "  (виправте конфлікти та виконайте \"git commit\")"
+msgid "  (fix conflicts and run \"git merge --continue\")"
+msgstr "  (виправте конфлікти і виконайте \"git merge --continue\")"
 
 msgid "  (use \"git merge --abort\" to abort the merge)"
 msgstr ""
@@ -25951,8 +26288,9 @@ msgstr ""
 msgid "All conflicts fixed but you are still merging."
 msgstr "Усі конфлікти виправлено, але ви все ще продовжуєте злиття."
 
-msgid "  (use \"git commit\" to conclude merge)"
-msgstr "  (скористайтесь \"git commit\", щоб завершити злиття)"
+msgid "  (use \"git merge --continue\" to conclude the merge)"
+msgstr ""
+"  (скористайтесь командою \"git merge --continue\", щоб завершити злиття)"
 
 msgid "You are in the middle of an am session."
 msgstr "Ви всередині am сеансу."
@@ -26548,7 +26886,7 @@ msgid "Send this email reply required"
 msgstr "Відповідь на запитання \"Надіслати цей лист?\" є обовʼязковою"
 
 msgid "The destination IMAP folder is not properly defined."
-msgstr "Директорія IMAP призначення не визначена належним чином."
+msgstr "Тека IMAP призначення не визначена належним чином."
 
 msgid "The required SMTP server is not properly defined."
 msgstr "Потрібний SMTP-сервер не визначено належним чином."
@@ -26673,28 +27011,3 @@ msgstr "Пропуск %s з суфіксом резервної копії \"%s
 #, perl-format
 msgid "Do you really want to send %s? [y|N]: "
 msgstr "Ви дійсно хочете відправити %s? [y|N]: "
-
-#~ msgid "cannot do a partial commit during a revert."
-#~ msgstr "неможливо зробити частковий коміт під час вивертання."
-
-#~ msgid "cannot do a partial commit during an am session."
-#~ msgstr "неможливо зробити частковий коміт під час сесії am."
-
-#~ msgid ""
-#~ "cannot do a partial commit while resolving conflicts during a rebase."
-#~ msgstr ""
-#~ "неможливо зробити частковий коміт під час вирішення конфліктів при "
-#~ "перебазуванні."
-
-#~ msgid "The now-empty commit has been dropped -- cannot amend."
-#~ msgstr "Тепер порожній коміт було відкинуто -- неможливо внести зміни."
-
-#~ msgid "You are in the middle of a revert -- cannot amend."
-#~ msgstr "Ви перебуваєте в процесі вивертання -- неможливо внести зміни."
-
-#~ msgid "You are in the middle of an am session -- cannot amend."
-#~ msgstr "Ви перебуваєте в процесі сесії am -- неможливо внести зміни."
-
-#~ msgid "You are resolving conflicts during a rebase -- cannot amend."
-#~ msgstr ""
-#~ "Ви вирішуєте конфлікти під час перебазування -- неможливо внести зміни."
