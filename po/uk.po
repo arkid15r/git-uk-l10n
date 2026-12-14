@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Git v2.98\n"
 "Report-Msgid-Bugs-To: Git Mailing List <git@vger.kernel.org>\n"
 "POT-Creation-Date: 2026-12-13 12:41-0800\n"
-"PO-Revision-Date: 2026-12-05 15:59-0800\n"
+"PO-Revision-Date: 2026-12-13 21:26-0800\n"
 "Last-Translator: Arkadii Yakovets <ark@cho.red>\n"
 "Language-Team: Ukrainian <https://github.com/arkid15r/git-uk-l10n/>\n"
 "Language: uk\n"
@@ -565,18 +565,19 @@ msgid ""
 "? - print help\n"
 "HUNKS SUMMARY - Hunks: %d, USE: %d, SKIP: %d\n"
 msgstr ""
-"j — перейти до наступного невизначеного шматка, прокрутити у кінці\n"
-"J — перейти до наступного шматка, прокрутити у кінці\n"
-"k — перейти до попереднього невизначеного шматка, прокрутити на початку\n"
-"K — перейти до попереднього шматка, прокрутити на початку\n"
+"j — перейти до наступного невизначеного шматка, у кінці перейти на початок\n"
+"J — перейти до наступного шматка, у кінці перейти на початок\n"
+"k — перейти до попереднього невизначеного шматка, на початку перейти в "
+"кінець\n"
+"K — перейти до попереднього шматка, на початку перейти в кінець\n"
 "g — вибрати шматок, до якого потрібно перейти\n"
 "/ — шукати шматок, що відповідає заданому регулярному виразу\n"
 "s — розділити поточний шматок на менші шматки\n"
 "e — вручну редагувати поточний шматок\n"
 "p — вивести поточний шматок\n"
 "P — вивести поточний шматок за допомогою пейджера\n"
-"> — перейти до наступного файлу, прокрутити у кінці\n"
-"< — перейти до попереднього файлу, прокрутити на початку\n"
+"> — перейти до наступного файлу, у кінці перейти на початок\n"
+"< — перейти до попереднього файлу, на початку перейти в кінець\n"
 "? — вивести довідку\n"
 "ПІДСУМОК ШМАТКІВ — Шматки: %d, ВИКОРИСТАНО: %d, ПРОПУЩЕНО: %d\n"
 
@@ -2027,7 +2028,7 @@ msgid "update tracked files"
 msgstr "оновити відстежувані файли"
 
 msgid "renormalize EOL of tracked files (implies -u)"
-msgstr "перенормувати EOL відстежуваних файлів (мається на увазі -u)"
+msgstr "перенормувати EOL відстежуваних файлів (передбачає -u)"
 
 msgid "add conflict-resolved tracked files"
 msgstr "додати відстежувані файли з вирішеними конфліктами"
@@ -3384,8 +3385,8 @@ msgstr "забагато аргументів для встановлення н
 msgid ""
 "could not set upstream of HEAD to %s when it does not point to any branch"
 msgstr ""
-"не вдалося встановити першоджерельне сховище HEAD у %s, який не вказує на "
-"жодну гілку"
+"не вдалося встановити першоджерельне сховище HEAD у %s, оскільки HEAD не "
+"вказує на жодну гілку"
 
 #, c-format
 msgid "no such branch '%s'"
@@ -5044,7 +5045,7 @@ msgid ""
 "\n"
 msgstr ""
 "Попереднє висмикування зараз порожнє, можливо, через вирішення конфлікту.\n"
-"Якщо ви все одно бажаєте додати його, скористайтесь командою\n"
+"Якщо ви все одно бажаєте закомітити його, скористайтесь:\n"
 "\n"
 "    git commit --allow-empty\n"
 "\n"
@@ -5072,7 +5073,7 @@ msgstr ""
 "    git cherry-pick --continue\n"
 "\n"
 "щоб продовжити висмикування решти комітів.\n"
-"Якщо ви хочете пропустити цей коміт, скористайтесь\n"
+"Якщо ви хочете пропустити цей коміт, скористайтесь:\n"
 "\n"
 "    git cherry-pick --skip\n"
 "\n"
@@ -5285,13 +5286,13 @@ msgid "You have nothing to amend."
 msgstr "Вам немає до чого вносити зміни."
 
 msgid "You are in the middle of a merge -- cannot amend."
-msgstr "Ви перебуваєте в процесі злиття -- неможливо внести зміни."
+msgstr "Ви перебуваєте в процесі злиття -- неможливо виправити коміт."
 
 msgid "You are in the middle of a cherry-pick -- cannot amend."
-msgstr "Ви перебуваєте в процесі висмикування - неможливо внести зміни."
+msgstr "Ви перебуваєте в процесі висмикування -- неможливо виправити коміт."
 
 msgid "You are in the middle of a rebase -- cannot amend."
-msgstr "Ви перебуваєте в процесі перебазування -- неможливо внести зміни."
+msgstr "Ви перебуваєте в процесі перебазування -- неможливо виправити коміт."
 
 msgid "--reset-author can be used only with -C, -c or --amend."
 msgstr "--reset-author можна використовувати лише з -C, -c або --amend."
@@ -7186,7 +7187,7 @@ msgstr "(нічого)"
 
 #, c-format
 msgid "refusing to fetch into branch '%s' checked out at '%s'"
-msgstr "відмовлено в отриманні в гілку \"%s\", що знаходиться в \"%s\""
+msgstr "відмовлено в отриманні в гілку \"%s\", переключену в \"%s\""
 
 #, c-format
 msgid "option \"%s\" value \"%s\" is not valid for %s"
@@ -7618,7 +7619,7 @@ msgstr ""
 "                    на %7s %s"
 
 msgid "Checking connectivity"
-msgstr "Перевірка підключення"
+msgstr "Перевірка звʼязності"
 
 #, c-format
 msgid "missing %s %s"
@@ -7650,9 +7651,9 @@ msgstr "Перевірка %s"
 #, c-format
 msgid "Checking connectivity (%d object)"
 msgid_plural "Checking connectivity (%d objects)"
-msgstr[0] "Перевірка підключення (%d обʼєкт)"
-msgstr[1] "Перевірка підключення (%d обʼєкти)"
-msgstr[2] "Перевірка підключення (%d обʼєктів)"
+msgstr[0] "Перевірка звʼязності (%d обʼєкт)"
+msgstr[1] "Перевірка звʼязності (%d обʼєкти)"
+msgstr[2] "Перевірка звʼязності (%d обʼєктів)"
 
 #, c-format
 msgid "%s: object corrupt or missing"
@@ -9191,7 +9192,7 @@ msgid ""
 "                       [--parse] [<file>...]"
 msgstr ""
 "git interpret-trailers [--in-place] [--trim-empty]\n"
-"                       [(--trailer (<ключ>|<аліасКлюча>)"
+"                       [(--trailer (<ключ>|<аліас-ключа>)"
 "[(=|:)<значення>])...]\n"
 "                       [--parse] [<файл>...]"
 
@@ -9658,7 +9659,7 @@ msgid "failed to create output files"
 msgstr "не вдалося створити вихідні файли"
 
 msgid "git cherry [-v] [<upstream> [<head> [<limit>]]]"
-msgstr "git cherry [-v] [<першоджерельне-сховище> [<голова> [<ліміт>]]]"
+msgstr "git cherry [-v] [<першоджерельне-сховище> [<верхівка> [<ліміт>]]]"
 
 #, c-format
 msgid ""
@@ -9834,8 +9835,7 @@ msgstr "використовувати повні назви шляхів"
 
 msgid "list entire tree; not just current directory (implies --full-name)"
 msgstr ""
-"показувати все дерево, а не лише поточну директорію (мається на увазі --full-"
-"name)"
+"показувати все дерево, а не лише поточну директорію (передбачає --full-name)"
 
 msgid "--format can't be combined with other format-altering options"
 msgstr "--format не можна комбінувати з іншими опціями зміни формату"
@@ -10173,7 +10173,7 @@ msgid ""
 msgstr ""
 "Будь ласка, введіть допис до коміту, щоб пояснити, чому це злиття є "
 "необхідним,\n"
-"особливо якщо воно об’єднує першоджерельні оновлення з тематичною гілкою.\n"
+"особливо якщо воно зливає оновлене першоджерело в тематичну гілку.\n"
 "\n"
 
 msgid "An empty message aborts the commit.\n"
@@ -10808,8 +10808,7 @@ msgid "read objects from stdin"
 msgstr "читати обʼєкти з stdin"
 
 msgid "load rewriting config for <command> (implies --stdin)"
-msgstr ""
-"завантажити перезапис конфігурації для <команда> (мається на увазі --stdin)"
+msgstr "завантажити перезапис конфігурації для <команда> (передбачає --stdin)"
 
 msgid "too few arguments"
 msgstr "замало аргументів"
@@ -11321,7 +11320,7 @@ msgid "do not pack objects in promisor packfiles"
 msgstr "не пакувати обʼєкти у promisor пакунки"
 
 msgid "implies --missing=allow-any"
-msgstr "мається на увазі --missing=allow-any"
+msgstr "передбачає --missing=allow-any"
 
 msgid "respect islands during delta compression"
 msgstr "поважати острови під час дельта компресії"
@@ -11427,8 +11426,9 @@ msgid ""
 "Generally this means that you provided a wildcard refspec which had no\n"
 "matches on the remote end."
 msgstr ""
-"Зазвичай це означає, що для визначника посилання, ви ввели символ "
-"підстановки, який не має збігів на віддаленому призначенні."
+"Зазвичай це означає, що ви вказали визначник посилання з символом "
+"підстановки, який не має\n"
+"збігів на віддаленій стороні."
 
 #, c-format
 msgid ""
@@ -11708,7 +11708,7 @@ msgid ""
 "your current branch '%s', without telling me what to push\n"
 "to update which remote branch."
 msgstr ""
-"Ви надсилаєте до віддаленої гілки \"%s\", яка не є першоджерелом\n"
+"Ви надсилаєте до віддаленого сховища \"%s\", яке не є першоджерелом\n"
 "вашої поточної гілки \"%s\", не кажучи мені, що надсилати\n"
 "і яку віддалену гілку оновлювати."
 
@@ -12189,7 +12189,7 @@ msgid "allow pre-rebase hook to run"
 msgstr "дозволити запуск pre-rebase гачка"
 
 msgid "be quiet. implies --no-stat"
-msgstr "працювати тихесенько. Мається на увазі --no-stat"
+msgstr "працювати тихесенько. Передбачає --no-stat"
 
 msgid "display a diffstat of what changed upstream"
 msgstr "відображати diffstat того, що змінилося у першоджерельному сховищі"
@@ -12269,9 +12269,7 @@ msgid "try to rebase merges instead of skipping them"
 msgstr "спробувати перебазувати злиття замість того, щоб пропускати їх"
 
 msgid "use 'merge-base --fork-point' to refine upstream"
-msgstr ""
-"скористайтесь \"merge-base --fork-point\", щоб зазначити першоджерельне "
-"сховище"
+msgstr "скористайтесь \"merge-base --fork-point\", щоб уточнити першоджерело"
 
 msgid "use the given merge strategy"
 msgstr "використати задану стратегію злиття"
@@ -12283,7 +12281,7 @@ msgid "pass the argument through to the merge strategy"
 msgstr "передати аргумент до стратегії злиття"
 
 msgid "rebase all reachable commits up to the root(s)"
-msgstr "перебазувати всі доступні коміти до кореня(ів)"
+msgstr "перебазувати всі досяжні коміти до кореня(ів)"
 
 msgid "automatically re-schedule any `exec` that fails"
 msgstr "автоматично переносити будь-який \"exec\", який завершився невдало"
@@ -12936,7 +12934,7 @@ msgstr "більше одного %s"
 
 #, c-format
 msgid "unhandled branch.%s.rebase=%s; assuming 'true'"
-msgstr "необроблене значення branch.%s.rebase=%s; припускаю \"true\""
+msgstr "необроблене значення branch.%s.rebase=%s; припускається \"true\""
 
 #, c-format
 msgid "Could not get fetch map for refspec %s"
@@ -12964,7 +12962,7 @@ msgid ""
 msgstr ""
 "Конфігурація %s remote.pushDefault у:\n"
 "\t%s:%d\n"
-"тепер називає неіснуюче віддалене посилання \"%s\""
+"тепер називає неіснуюче віддалене сховище \"%s\""
 
 msgid ""
 "The remote you are trying to rename has conflicting references in the\n"
@@ -14513,7 +14511,7 @@ msgstr "існуючі шаблони розрідженого переходу 
 
 msgid "please run from the toplevel directory in non-cone mode"
 msgstr ""
-"будь ласка, запускайте з директорії верхнього рівня в неконусному режимі"
+"будь ласка, запускайте з директорії верхнього рівня в режимі без конуса"
 
 msgid "specify directories rather than patterns (no leading slash)"
 msgstr "вказати директорії замість шаблонів (без першого слешу)"
@@ -14857,7 +14855,7 @@ msgid "include untracked files in stash"
 msgstr "в тому числі невідстежувані файли схову"
 
 msgid "include ignore files"
-msgstr "в тому числі файли ігнорування"
+msgstr "включати файли ігнорування"
 
 #, c-format
 msgid "cannot parse commit %s"
@@ -15394,7 +15392,7 @@ msgid "don't print cloning progress"
 msgstr "не виводити хід клонування"
 
 msgid "disallow cloning into non-empty directory, implies --init"
-msgstr "заборонити клонування у непорожній каталог, мається на увазі --init"
+msgstr "заборонити клонування у непорожню директорію, передбачає --init"
 
 msgid ""
 "git submodule [--quiet] update [--init [--filter=<filter-spec>]] [--remote] "
@@ -18008,7 +18006,7 @@ msgid "refusing to work with overly long line in '%s' on line %<PRIuMAX>"
 msgstr "відмовлено в роботі з занадто довгим рядком у \"%s\", рядок %<PRIuMAX>"
 
 msgid "the remote end hung up upon initial contact"
-msgstr "віддалене призначення відключилося при першому контакті"
+msgstr "віддалена сторона відключилася при першому контакті"
 
 msgid ""
 "Could not read from remote repository.\n"
@@ -18797,7 +18795,7 @@ msgid "use empty blobs as rename source"
 msgstr "використовувати порожні blobs як джерело перейменування"
 
 msgid "merges"
-msgstr "злиття"
+msgstr "merges"
 
 msgid "continue listing the history of a file beyond renames"
 msgstr "продовжити виведення історії файлу після перейменування"
@@ -19443,7 +19441,7 @@ msgstr "непідтримуваний тип виводу команд \"%s\""
 
 #, c-format
 msgid "no directory given for '%s' option\n"
-msgstr "не вказано директорію для \"%s\" опції\n"
+msgstr "не вказано директорію для опції \"%s\"\n"
 
 #, c-format
 msgid "no namespace given for --namespace\n"
@@ -19601,7 +19599,7 @@ msgid ""
 "ssh-keygen -Y sign is needed for ssh signing (available in openssh version "
 "8.2p1+)"
 msgstr ""
-"ssh-keygen -Y sign потрібен для ssh підписання (доступно у openssh версії "
+"ssh-keygen -Y sign потрібен для підписання SSH (доступний у версії OpenSSH "
 "8.2p1+)"
 
 #, c-format
@@ -19862,7 +19860,8 @@ msgstr "аргумент до --packfile має бути коректним хе
 #, c-format
 msgid "negative value for http.postBuffer; defaulting to %d"
 msgstr ""
-"відʼємне значення для http.postBuffer; зміна до значення за замовчуванням %d"
+"відʼємне значення для http.postBuffer; використовується значення за "
+"замовчуванням %d"
 
 msgid "Delegation control is not supported with cURL < 7.22.0"
 msgstr "Контроль делегування не підтримується з cURL < 7.22.0"
@@ -20778,11 +20777,11 @@ msgstr "відмовлено в створенні невірно сформов
 
 #, c-format
 msgid "read error while indexing %s"
-msgstr "помилка считування при індексації %s"
+msgstr "помилка зчитування при індексації %s"
 
 #, c-format
 msgid "short read while indexing %s"
-msgstr "помилка считування замалого вмісту при індексації %s"
+msgstr "неповне зчитування при індексації %s"
 
 #, c-format
 msgid "%s: failed to insert into database"
@@ -20928,11 +20927,12 @@ msgstr ""
 "символами,\n"
 "тому що воно буде проігноровано, якщо ви просто вкажете 40-hex. Такі "
 "посилання\n"
-"можуть бути створені помилково. Наприклад\n"
+"можуть бути створені помилково. Наприклад,\n"
 "\n"
 "  git switch -c $br $(git rev-parse ...)\n"
 "\n"
-"де \"$br\" якимось чином порожнє, створює 40-hex посилання. Будь ласка\n"
+"де \"$br\" якимось чином порожнє, і створюється посилання з 40-hex. Будь "
+"ласка,\n"
 "перевірте ці посилання і, можливо, видаліть їх. Щоб вимкнути це "
 "повідомлення, виконайте\n"
 "\"git config set advice.objectNameWarning false\""
@@ -20955,7 +20955,7 @@ msgid ""
 "hint: Did you mean '%.*s:%s' aka '%.*s:./%s'?"
 msgstr ""
 "шлях \"%s\" існує, але не \"%s\"\n"
-"підказка: ви мали на увазі \"%.*s:%s\" або \"%.*s:./%s\"?"
+"підказка: ви мали на увазі \"%.*s:%s\", тобто \"%.*s:./%s\"?"
 
 #, c-format
 msgid "path '%s' does not exist in '%.*s'"
@@ -20975,7 +20975,7 @@ msgid ""
 "hint: Did you mean ':%d:%s' aka ':%d:./%s'?"
 msgstr ""
 "шлях \"%s\" є в індексі, але не \"%s\"\n"
-"підказка: ви мали на увазі \":%d:%s\" або \":%d:./%s\"?"
+"підказка: ви мали на увазі \":%d:%s\", тобто \":%d:./%s\"?"
 
 #, c-format
 msgid "path '%s' exists on disk, but not in the index"
@@ -22645,7 +22645,7 @@ msgid ""
 "\n"
 "\tgit branch -m <name>\n"
 msgstr ""
-"Використання \"%s\" як назву для початкової гілки. Ця назва гілки за "
+"Використання \"%s\" як назви для початкової гілки. Ця назва гілки за "
 "замовчуванням\n"
 "зміниться на \"main\" у Git 3.0. Щоб налаштувати початкову назву гілки,\n"
 "яка буде використовуватися у всіх ваших нових сховищах, що приховає це "
@@ -24446,7 +24446,7 @@ msgid ""
 "\n"
 msgstr ""
 "виконання пройшло успішно: %s\n"
-"але залишило зміни в індексі та/або робочому дереві\n"
+"але залишило зміни в індексі та/або робочому дереві.\n"
 "Зробіть коміт або додайте зміни до схову, а потім запустіть\n"
 "\n"
 "  git rebase --continue\n"
@@ -24946,14 +24946,16 @@ msgstr "спроба переініціалізувати сховище з ін
 
 msgid ""
 "attempt to reinitialize repository with different reference storage payload"
-msgstr "спроба переініціалізувати сховище з іншим payload зберігання посилань"
+msgstr ""
+"спроба переініціалізувати сховище з іншим вмістом URI зберігання посилань"
 
 msgid "attempt to reinitialize repository with different object storage format"
 msgstr "спроба переініціалізувати сховище з іншим форматом зберігання обʼєктів"
 
 msgid ""
 "attempt to reinitialize repository with different object storage payload"
-msgstr "спроба переініціалізувати сховище з іншим payload зберігання обʼєктів"
+msgstr ""
+"спроба переініціалізувати сховище з іншим вмістом URI зберігання обʼєктів"
 
 #, c-format
 msgid "%s already exists"
@@ -26899,7 +26901,7 @@ msgid ""
 "\n"
 msgstr ""
 "    Наведений вище список копій було розширено додатковими\n"
-"    адресами, знайденими у дописі до коміту латки. Зазвичай\n"
+"    адресами, знайденими у дописі до коміту латки. За замовчуванням\n"
 "    send-email запитує перед надсиланням, коли це трапляється.\n"
 "    Цю поведінку можна контролювати за допомогою параметра "
 "sendemail.confirm\n"
